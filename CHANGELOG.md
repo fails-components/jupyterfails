@@ -2,6 +2,48 @@
 
 <!-- <START NEW CHANGELOG ENTRY> -->
 
+## 0.0.7
+
+([Full Changelog](https://github.com/fails-components/jupyterfails/compare/@fails-components/jupyter-applet-view@0.0.6...57f76ff60867ce7a2de49f23510740ffa31f9dd7))
+
+### Maintenance and upkeep improvements
+
+- Update to 0.9.0 jupyter lite [#79](https://github.com/fails-components/jupyterfails/pull/79) ([@martenrichter](https://github.com/martenrichter))
+
+### Other merged PRs
+
+- Bump domutils from 4.0.2 to 4.1.2 [#80](https://github.com/fails-components/jupyterfails/pull/80) ([@martenrichter](https://github.com/martenrichter))
+- Bump sanitize-html from 2.17.6 to 2.18.2 [#75](https://github.com/fails-components/jupyterfails/pull/75) ([@martenrichter](https://github.com/martenrichter))
+- Bump dompurify from 3.4.12 to 3.5.1 [#74](https://github.com/fails-components/jupyterfails/pull/74) ([@martenrichter](https://github.com/martenrichter))
+- Bump cross-spawn from 6.0.6 to 6.0.10 [#73](https://github.com/fails-components/jupyterfails/pull/73) ([@martenrichter](https://github.com/martenrichter))
+- Bump fast-uri from 3.1.8 to 3.1.9 [#72](https://github.com/fails-components/jupyterfails/pull/72) ([@martenrichter](https://github.com/martenrichter))
+- Bump postcss-selector-parser from 6.1.4 to 6.1.5 [#71](https://github.com/fails-components/jupyterfails/pull/71) ([@martenrichter](https://github.com/martenrichter))
+- Bump undici from 6.29.0 to 6.29.1 [#70](https://github.com/fails-components/jupyterfails/pull/70) ([@martenrichter](https://github.com/martenrichter))
+- Bump nx from 22.7.7 to 22.7.12 [#69](https://github.com/fails-components/jupyterfails/pull/69) ([@martenrichter](https://github.com/martenrichter))
+- Bump handlebars from 4.7.9 to 4.7.10 [#67](https://github.com/fails-components/jupyterfails/pull/67) ([@martenrichter](https://github.com/martenrichter))
+- Bump source-map-js from 1.2.1 to 1.2.2 [#66](https://github.com/fails-components/jupyterfails/pull/66) ([@martenrichter](https://github.com/martenrichter))
+- Bump shell-quote from 1.10.0 to 1.12.0 [#65](https://github.com/fails-components/jupyterfails/pull/65) ([@martenrichter](https://github.com/martenrichter))
+- Bump fast-uri from 3.1.5 to 3.1.8 [#63](https://github.com/fails-components/jupyterfails/pull/63) ([@martenrichter](https://github.com/martenrichter))
+- Bump undici from 6.28.0 to 6.29.0 [#62](https://github.com/fails-components/jupyterfails/pull/62) ([@martenrichter](https://github.com/martenrichter))
+- Bump browserslist from 4.28.6 to 4.29.1 [#61](https://github.com/fails-components/jupyterfails/pull/61) ([@martenrichter](https://github.com/martenrichter))
+- Bump ip-address from 10.4.0 to 10.7.2 [#60](https://github.com/fails-components/jupyterfails/pull/60) ([@martenrichter](https://github.com/martenrichter))
+- Bump mermaid from 11.16.0 to 11.16.1 [#58](https://github.com/fails-components/jupyterfails/pull/58) ([@martenrichter](https://github.com/martenrichter))
+- Bump postcss from 8.5.20 to 8.5.25 [#57](https://github.com/fails-components/jupyterfails/pull/57) ([@martenrichter](https://github.com/martenrichter))
+- Bump fast-uri from 3.1.4 to 3.1.5 [#56](https://github.com/fails-components/jupyterfails/pull/56) ([@martenrichter](https://github.com/martenrichter))
+- Bump ip-address from 10.2.0 to 10.4.0 [#55](https://github.com/fails-components/jupyterfails/pull/55) ([@martenrichter](https://github.com/martenrichter))
+- Bump undici from 6.27.0 to 6.28.0 [#54](https://github.com/fails-components/jupyterfails/pull/54) ([@martenrichter](https://github.com/martenrichter))
+
+### Contributors to this release
+
+The following people contributed discussions, new ideas, code and documentation contributions, and review.
+See [our definition of contributors](https://github-activity.readthedocs.io/en/latest/use/#how-does-this-tool-define-contributions-in-the-reports).
+
+([GitHub contributors page for this release](https://github.com/fails-components/jupyterfails/graphs/contributors?from=2026-07-20&to=2026-12-25&type=c))
+
+@martenrichter ([activity](https://github.com/search?q=repo%3Afails-components%2Fjupyterfails+involves%3Amartenrichter+updated%3A2026-07-20..2026-12-25&type=Issues))
+
+<!-- <END NEW CHANGELOG ENTRY> -->
+
 ## 0.0.6
 
 ([Full Changelog](https://github.com/fails-components/jupyterfails/compare/@fails-components/jupyter-applet-view@0.0.5...f61f76c00dffecd60970284008040f28bb70ec9e))
@@ -46,8 +88,6 @@ See [our definition of contributors](https://github-activity.readthedocs.io/en/l
 ([GitHub contributors page for this release](https://github.com/fails-components/jupyterfails/graphs/contributors?from=2025-12-21&to=2026-07-20&type=c))
 
 @martenrichter ([activity](https://github.com/search?q=repo%3Afails-components%2Fjupyterfails+involves%3Amartenrichter+updated%3A2025-12-21..2026-07-20&type=Issues))
-
-<!-- <END NEW CHANGELOG ENTRY> -->
 
 ## 0.0.5
 
