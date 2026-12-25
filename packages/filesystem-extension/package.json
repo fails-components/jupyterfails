@@ -60,17 +60,17 @@
         "watch:labextension": "jupyter labextension watch ."
     },
     "dependencies": {
-        "@jupyterlab/coreutils": "^6.6.0",
-        "@jupyterlab/services": "^7.6.0",
-        "@jupyterlab/settingregistry": "~4.6.0",
+        "@jupyterlab/coreutils": "^6.7.0",
+        "@jupyterlab/services": "^7.7.0",
+        "@jupyterlab/settingregistry": "~4.7.0",
         "@lumino/coreutils": "^2.2.2",
         "@lumino/signaling": "^2.1.5",
         "json5": "^2.2.3"
     },
     "devDependencies": {
-        "@jupyter/builder": "~1.0.0",
+        "@jupyter/builder": "~1.4.0",
         "@jupyter/eslint-plugin": "0.0.5",
-        "@jupyterlab/testutils": "~4.6.0",
+        "@jupyterlab/testutils": "~4.7.0",
         "@stylistic/eslint-plugin": "^5.10.0",
         "@types/jest": "^29.2.0",
         "@types/json-schema": "^7.0.11",

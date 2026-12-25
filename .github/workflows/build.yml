@@ -36,7 +36,7 @@ jobs:
       uses: jupyterlab/maintainer-tools/.github/actions/base-setup@v1
 
     - name: Install dependencies
-      run: python -m pip install -U "jupyterlab>=4.0.0,<5"
+      run: python -m pip install -U "jupyterlab>=4.7.0,<5"
 
     - name: Lint the extensions
       run: |
@@ -106,7 +106,7 @@ jobs:
     - name: Install Python
       uses: actions/setup-python@v5
       with:
-        python-version: '3.10'
+        python-version: '3.11'
         architecture: 'x64'
     - uses: actions/download-artifact@v8
       with:
@@ -119,7 +119,7 @@ jobs:
         sudo rm -rf $(which node)
         ls -la
 
-        pip install "jupyterlab>=4.6.0,<5" ${{ matrix.python }}*.whl
+        pip install "jupyterlab>=4.7.0,<5" ${{ matrix.python }}*.whl
 
 
         jupyter labextension list
@@ -165,7 +165,7 @@ jobs:
       run: |
         set -eux
         ls -la
-        python -m pip install "jupyterlab>=4.0.0,<5" ${{ matrix.python }}*.whl
+        python -m pip install "jupyterlab>=4.7.0,<5" ${{ matrix.python }}*.whl
 
 #    - name: Install dependencies
 #      working-directory: ui-tests

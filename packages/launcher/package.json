@@ -41,7 +41,7 @@
         "clean": "jlpm clean:lib",
         "clean:lib": "rimraf lib tsconfig.tsbuildinfo",
         "clean:lintcache": "rimraf .eslintcache .stylelintcache",
-        "clean:labextension": "rimraf fails_components_jupyter_interceptor/labextension fails_components_jupyter_interceptor/_version.py",
+        "clean:labextension": "rimraf fails_components_jupyter_launcher/labextension fails_components_jupyter_launcher/_version.py",
         "clean:all": "jlpm clean:lib && jlpm clean:labextension && jlpm clean:lintcache",
         "eslint": "jlpm eslint:check --fix",
         "eslint:check": "eslint . --cache --ext .ts,.tsx",
@@ -61,24 +61,24 @@
     },
     "dependencies": {
         "@fails-components/jupyter-filesystem-extension": "^0.0.6",
-        "@jupyter-notebook/application": "~7.6.0",
-        "@jupyterlab/application": "~4.6.0",
-        "@jupyterlab/apputils": "^4.7.0",
-        "@jupyterlab/docmanager": "~4.6.0",
-        "@jupyterlab/docregistry": "~4.6.0",
-        "@jupyterlab/notebook": "~4.6.0",
-        "@jupyterlab/services": "~7.6.0",
-        "@jupyterlite/application-extension": "~0.8.1",
-        "@jupyterlite/apputils": "~0.8.1",
+        "@jupyter-notebook/application": "~7.7.0",
+        "@jupyterlab/application": "~4.7.0",
+        "@jupyterlab/apputils": "^4.8.0",
+        "@jupyterlab/docmanager": "~4.7.0",
+        "@jupyterlab/docregistry": "~4.7.0",
+        "@jupyterlab/notebook": "~4.7.0",
+        "@jupyterlab/services": "~7.7.0",
+        "@jupyterlite/application-extension": "~0.9.0",
+        "@jupyterlite/apputils": "~0.9.0",
         "@lumino/coreutils": "^2.2.2",
         "@lumino/signaling": "^2.1.5",
-        "@lumino/widgets": "^2.8.0",
+        "@lumino/widgets": "^2.11.0",
         "json5": "^2.2.3"
     },
     "devDependencies": {
-        "@jupyter/builder": "~1.0.0",
+        "@jupyter/builder": "~1.4.0",
         "@jupyter/eslint-plugin": "0.0.5",
-        "@jupyterlab/testutils": "~4.6.0",
+        "@jupyterlab/testutils": "~4.7.0",
         "@stylistic/eslint-plugin": "^5.10.0",
         "@types/jest": "^29.2.0",
         "@types/json-schema": "^7.0.11",
@@ -119,7 +119,7 @@
         "sharedPackages": {
             "@fails-components/jupyter-filesystem-extension": {
                 "singleton": true,
-                "requiredVersion": "^0.0.5",
+                "requiredVersion": "^0.0.6",
                 "import": false
             }
         }
