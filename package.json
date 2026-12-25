@@ -52,9 +52,9 @@
         "watch:labextension": "lerna exec --no-private --stream jupyter labextension watch ."
     },
     "devDependencies": {
-        "@jupyter/builder": "^1.0.0",
+        "@jupyter/builder": "^1.4.0",
         "@jupyter/eslint-plugin": "0.0.5",
-        "@jupyterlab/testutils": "~4.6.0",
+        "@jupyterlab/testutils": "~4.7.0",
         "@stylistic/eslint-plugin": "^5.10.0",
         "@types/jest": "^29.2.0",
         "@types/json-schema": "^7.0.11",

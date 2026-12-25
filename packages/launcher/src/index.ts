@@ -329,9 +329,26 @@ const installFetchPatches = ({
       injectPrefix +
       (options?.type === 'module'
         ? `
-      import('${scriptURL.href}').catch(error => {
-        console.error('Can not load module patching Worker:', error);
-      });`
+      const __pendingMessages = [];
+      const __bufferHandler = e => __pendingMessages.push(e);
+      globalThis.addEventListener('message', __bufferHandler);
+      import('${scriptURL.href}')
+        .then(() => {
+          globalThis.removeEventListener('message', __bufferHandler);
+          for (const e of __pendingMessages) {
+            globalThis.dispatchEvent(
+              new MessageEvent('message', {
+                data: e.data,
+                ports: Array.from(e.ports)
+              })
+            );
+          }
+          __pendingMessages.length = 0;
+        })
+        .catch(error => {
+          globalThis.removeEventListener('message', __bufferHandler);
+          console.error('Can not load module patching Worker:', error);
+        });`
         : `
       importScripts('${scriptURL.href}')
       `);
